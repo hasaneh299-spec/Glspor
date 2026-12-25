@@ -1,0 +1,6 @@
+{
+  "name": "GL Live",
+  "description": "GL Live (Gahmouche Lahcent) — تطبيق نتائج المباريات المباشرة الحقيقية، شعارات الأندية الرسمية، الأخبار، الإحصائيات، الترتيب، والإشعارات الفورية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

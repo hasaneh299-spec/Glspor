@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">GL Live</string>
+    <string name="notif_channel_goals_name">أهداف المباريات</string>
+    <string name="notif_channel_goals_desc">إشعارات فورية لحظة تسجيل الأهداف وتغيير النتيجة</string>
+    <string name="notif_channel_kickoff_name">بداية المباريات</string>
+    <string name="notif_channel_kickoff_desc">تنبيهات قبل انطلاق المباريات المهمة والمفضلة</string>
+    <string name="notif_channel_news_name">أخبار عاجلة</string>
+    <string name="notif_channel_news_desc">أهم أخبار كرة القدم العالمية والعربية</string>
+    <string name="notif_channel_transfers_name">الانتقالات الرسمية</string>
+    <string name="notif_channel_transfers_desc">متابعة صفقات وانتقالات اللاعبين لحظة بلحظة</string>
+    <string name="widget_gl_live_desc">نتائج المباريات المباشرة والمباراة القادمة من GL Live</string>
+</resources>
